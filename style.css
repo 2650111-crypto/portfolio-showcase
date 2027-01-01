@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #f3f5f9; margin: 0; }
+header { background: #14365c; color: white; text-align: center; padding: 30px; }
+section { background: white; max-width: 700px; margin: 16px auto; padding: 20px; border-radius: 10px; }
+h2 { color: #14365c; }
+footer { text-align: center; padding: 20px; }
